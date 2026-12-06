@@ -187,6 +187,13 @@ h1.hero-name{font-size:clamp(4.6rem,22vw,7.4rem);line-height:1.08;margin-block:1
 .note{display:flex;gap:9px;align-items:flex-start;margin-top:18px;font-size:13.5px;line-height:1.75;color:var(--muted)}
 .note .mark{width:7px;height:7px;flex:none;margin-top:8px;background:var(--muted);border-radius:1.5px}
 
+/* ============ إعلان توبة ============ */
+.ad{display:grid;justify-items:center}
+#ad .sec-note{flex:0 1 auto;margin-inline-start:0;text-align:start}
+.ad video{width:100%;max-width:min(100%,320px);aspect-ratio:9/16;height:auto;display:block;
+  background:#000;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+@media (min-width:760px){ .ad video{max-width:340px} }
+
 /* ============ المواقع ============ */
 .rows{display:grid;gap:12px}
 .row{display:grid;gap:14px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
@@ -457,6 +464,20 @@ h1.hero-name{font-size:clamp(4.6rem,22vw,7.4rem);line-height:1.08;margin-block:1
       <span class="mark" aria-hidden="true"></span>
       <span>التطبيقات دي شغل حقيقي عملته، والنسخ اللي هنا للعرض والتجربة — مش أنظمة عميل شغالة.</span>
     </p>
+  </section>
+
+  <!-- ============ إعلان توبة ============ -->
+  <section class="sec wrap" id="ad">
+    <div class="sec-head">
+      <h2 class="sec-title">إعلان توبة</h2>
+      <p class="sec-note">فيديو تعريفي بتطبيق توبة.</p>
+    </div>
+    <div class="ad">
+      <video controls playsinline preload="metadata" width="1080" height="1920" poster="assets/toba-ad-poster.jpg" aria-label="إعلان توبة">
+        <source src="Toba-ad.mp4" type="video/mp4">
+        متصفحك مش بيدعم تشغيل الفيديو.
+      </video>
+    </div>
   </section>
 
   <!-- ============ المواقع ============ -->
